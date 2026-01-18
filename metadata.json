@@ -1,0 +1,9 @@
+{
+  "name": "FEXMAX AI",
+  "description": "Premium AI experience with real-time voice interaction and advanced chat capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
